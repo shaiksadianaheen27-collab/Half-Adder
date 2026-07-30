@@ -1,0 +1,33 @@
+# Half Adder using Verilog
+
+## Description
+A Half Adder is a combinational circuit that adds two 1-bit binary inputs.
+
+### Inputs
+- A
+- B
+
+### Outputs
+- Sum
+- Carry
+
+### Logic
+- Sum = A ^ B
+- Carry = A & B
+
+## Truth Table
+
+| A | B | Sum | Carry |
+|---|---|-----|-------|
+| 0 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 0 |
+| 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 1 |
+
+## Files
+- `half_adder.v` - Verilog design
+- `half_adder_tb.v` - Testbench
+- `expected_output.txt` - Simulation output
+
+## Author
+Your Name
